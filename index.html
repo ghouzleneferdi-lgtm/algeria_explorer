@@ -1,0 +1,605 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Algeria Explorer | Discover Algeria</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+   
+    <link rel="stylesheet" href="style.css">
+	
+
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+</head>
+
+<body>
+
+   
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+			<button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+    ☰
+</button>
+                ALGERIA <span>EXPLORER</span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#destinations">DESTINATIONS</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#about">ABOUT</a></li>
+				<li><a href="#heritage">Heritage</a></li>
+				<li> <a href="#map">Explore Map</a></li>
+            </ul>
+
+            <a href="#destinations" class="nav-button">
+                EXPLORE
+            </a>
+
+        </nav>
+    </header>
+
+
+   
+    <main>
+
+      
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    THE BEAUTY OF NORTH AFRICA
+                </p>
+
+                <h1>
+                    Discover <span>Algeria</span>
+                </h1>
+
+                <p class="hero-description">
+                    From the Mediterranean coast to the golden Sahara,
+                    discover a land filled with breathtaking landscapes,
+                    rich culture and unforgettable experiences.
+                </p>
+
+                <a href="#destinations" class="hero-button">
+                    DISCOVER MORE
+                </a>
+
+            </div>
+
+        </section>
+		
+<div class="zellige-decoration"></div>
+
+		
+
+
+<section class="destinations" id="destinations">
+
+    <div class="section-heading">
+        <p class="section-subtitle">EXPLORE ALGERIA</p>
+        <h2>Discover Our Destinations</h2>
+        <p>From the Mediterranean to the Sahara, explore the beauty of Algeria.</p>
+    </div>
+
+    
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="history">History</button>
+        <button class="filter-btn" data-filter="beach">Beaches</button>
+    </div>
+
+   
+    <div class="destination-grid">
+
+        <article class="destination-card" data-category="nature">
+            <img src="images/constantine.jpg" alt="Constantine">
+            <div class="destination-info">
+                <span>THE CITY OF BRIDGES</span>
+                <h3>Constantine</h3>
+                <p>Discover breathtaking bridges and ancient architecture.</p>
+                <a href="#about">EXPLORE MORE →</a>
+            </div>
+        </article>
+
+        <article class="destination-card" data-category="nature">
+            <img src="images/djanet.jpg" alt="Djanet">
+            <div class="destination-info">
+                <span>THE SAHARA DESERT</span>
+                <h3>Djanet</h3>
+                <p>Experience the magic of the Algerian Sahara.</p>
+                <a href="#about">EXPLORE MORE →</a>
+            </div>
+        </article>
+
+        <article class="destination-card" data-category="beach">
+            <img src="images/jijel.jpg" alt="Jijel">
+            <div class="destination-info">
+                <span>MEDITERRANEAN COAST</span>
+                <h3>Jijel</h3>
+                <p>Explore beautiful beaches and turquoise waters.</p>
+                <a href="#about">EXPLORE MORE →</a>
+            </div>
+        </article>
+
+        <article class="destination-card" data-category="history">
+            <img src="images/timgad.jpg" alt="Timgad">
+            <div class="destination-info">
+                <span>ROMAN HERITAGE</span>
+                <h3>Timgad</h3>
+                <p>Travel through the history of ancient civilizations.</p>
+                <a href="#about">EXPLORE MORE →</a>
+            </div>
+        </article>
+
+        <article class="destination-card" data-category="history">
+            <img src="images/algiers.jpg" alt="Algiers">
+            <div class="destination-info">
+                <span>THE WHITE CITY</span>
+                <h3>Algiers</h3>
+                <p>Discover the charm of the capital and its Casbah.</p>
+                <a href="#about">EXPLORE MORE →</a>
+            </div>
+        </article>
+
+        <article class="destination-card" data-category="history">
+            <img src="images/ghardaia.jpg" alt="Ghardaia">
+            <div class="destination-info">
+                <span>ARCHITECTURAL HERITAGE</span>
+                <h3>Ghardaia</h3>
+                <p>Discover the unique architecture of the Mzab Valley.</p>
+                <a href="#about">EXPLORE MORE →</a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<section class="gallery" id="gallery">
+
+    <div class="section-heading">
+        <p class="section-subtitle">BEAUTY IN EVERY CORNER</p>
+
+        <h2>Explore Our Gallery</h2>
+
+        <p>
+            A visual journey through the breathtaking beauty
+            of Algeria.
+        </p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="images/djanet.jpg"
+                 alt="Sahara Desert"
+                 class="gallery-image">
+            <div class="gallery-overlay">
+                <h3>The Golden Sahara</h3>
+                <span>Djanet</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/constantine.jpg"
+                 alt="Constantine Bridges"
+                 class="gallery-image">
+            <div class="gallery-overlay">
+                <h3>City of Bridges</h3>
+                <span>Constantine</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/jijel.jpg"
+                 alt="Jijel Beach"
+                 class="gallery-image">
+            <div class="gallery-overlay">
+                <h3>Mediterranean Paradise</h3>
+                <span>Jijel</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/timgad.jpg"
+                 alt="Timgad Ruins"
+                 class="gallery-image">
+            <div class="gallery-overlay">
+                <h3>Ancient Civilization</h3>
+                <span>Timgad</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/algiers.jpg"
+                 alt="Algiers"
+                 class="gallery-image">
+            <div class="gallery-overlay">
+                <h3>The White City</h3>
+                <span>Algiers</span>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/ghardaia.jpg"
+                 alt="Ghardaia"
+                 class="gallery-image">
+            <div class="gallery-overlay">
+                <h3>Desert Architecture</h3>
+                <span>Ghardaia</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="lightbox" id="lightbox">
+
+    <button class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Close image">&times;</button>
+
+    <button class="lightbox-prev"
+            id="lightboxPrev"
+            aria-label="Previous image">&#10094;</button>
+
+    <img src="" alt="Selected destination"
+         id="lightboxImage">
+
+    <button class="lightbox-next"
+            id="lightboxNext"
+            aria-label="Next image">&#10095;</button>
+
+</div>
+
+
+
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="images/algiers.jpg" alt="Algerian Heritage">
+    </div>
+
+    <div class="about-content">
+
+        <p class="section-subtitle">ABOUT ALGERIA</p>
+
+        <h2>A Country of Beauty, History and Diversity</h2>
+
+        <p>
+            Algeria is the largest country in Africa,
+            offering a remarkable combination of natural
+            beauty, historical treasures and cultural diversity.
+        </p>
+
+        <p>
+            From the Mediterranean coastline to the vast Sahara
+            Desert, every region tells a unique story.
+        </p>
+
+        <div class="about-stats">
+
+            <div>
+                <h3>69</h3>
+                <span>Wilayas</span>
+            </div>
+
+            <div>
+                <h3>2.38M</h3>
+                <span>Km² of Land</span>
+            </div>
+
+            <div>
+                <h3>UNESCO</h3>
+                <span>World Heritage</span>
+            </div>
+
+        </div>
+
+        <a href="#contact" class="hero-button">
+            CONTACT US
+			
+        </a>
+		</div>
+
+    
+</section>
+
+
+<section class="map-section" id="map">
+
+    <div class="map-heading">
+        <span>EXPLORE ALGERIA</span>
+        <h2>Discover Algeria on the Map</h2>
+        <p>
+            From the Mediterranean coast to the Sahara desert,
+            discover the most beautiful destinations in Algeria.
+        </p>
+    </div>
+
+    <div class="map-content">
+        <div class="map-side">
+            <h3>Explore Destinations</h3>
+            <p>Choose a destination to discover it on the map.</p>
+
+            <button class="map-place" onclick="goToPlace(36.7529, 3.0420)">
+                <span>01</span> Algiers
+            </button>
+
+            <button class="map-place" onclick="goToPlace(36.3650, 6.6147)">
+                <span>02</span> Constantine
+            </button>
+
+            <button class="map-place" onclick="goToPlace(36.8206, 5.7667)">
+                <span>03</span> Jijel
+            </button>
+
+            <button class="map-place" onclick="goToPlace(36.7500, 5.0833)">
+                <span>04</span> Bejaia
+            </button>
+
+            <button class="map-place" onclick="goToPlace(35.6971, -0.6308)">
+                <span>05</span> Oran
+            </button>
+
+            <button class="map-place" onclick="goToPlace(32.4910, 3.6730)">
+                <span>06</span> Ghardaia
+            </button>
+
+            <button class="map-place" onclick="goToPlace(24.5550, 9.4840)">
+                <span>07</span> Djanet
+            </button>
+
+            <button class="map-place" onclick="goToPlace(35.4845, 6.4682)">
+                <span>08</span> Timgad
+            </button>
+
+            <button class="map-place" onclick="goToPlace(36.4500, 4.0833)">
+                <span>09</span> Tikjda
+            </button>
+
+            <button class="map-place" onclick="goToPlace(34.8828, -1.3167)">
+                <span>10</span> Tlemcen
+            </button>
+        </div>
+
+        <div class="map-wrapper">
+            <div id="algeria-map"></div>
+        </div>
+    </div>
+
+</section>
+
+
+
+<section class="heritage" id="heritage">
+
+    <div class="heritage-heading">
+        <span class="heritage-subtitle">OUR CULTURE & IDENTITY</span>
+        <h2>Discover Algerian Heritage</h2>
+        <p>
+            Explore the beauty of Algeria through its traditional art,
+            crafts, clothing and architecture.
+        </p>
+        <div class="zellige-decoration"></div>
+    </div>
+
+    <div class="heritage-container">
+
+        <div class="heritage-card">
+            <img src="images/heritage-zellige.jpg" alt="Algerian traditional zellige">
+            <div class="heritage-info">
+                <span>01 — Traditional Art</span>
+                <h3>Algerian Zellige</h3>
+                <p>
+                    Discover geometric patterns and beautiful colors
+                    inspired by traditional Algerian architecture.
+                </p>
+            </div>
+        </div>
+
+        <div class="heritage-card">
+            <img src="images/heritage-pottery.jpg" alt="Traditional Algerian pottery">
+            <div class="heritage-info">
+                <span>02 — Handmade Crafts</span>
+                <h3>Traditional Pottery</h3>
+                <p>
+                    Explore handmade pottery, decorated ceramics
+                    and the creativity of Algerian artisans.
+                </p>
+            </div>
+        </div>
+
+        <div class="heritage-card">
+            <img src="images/heritage-clothing.jpg" alt="Algerian traditional clothing">
+            <div class="heritage-info">
+                <span>03 — Traditional Clothing</span>
+                <h3>Algerian Clothing</h3>
+                <p>
+                    Admire the elegance of traditional outfits
+                    and the diversity of clothing across Algeria.
+                </p>
+            </div>
+        </div>
+
+        <div class="heritage-card">
+            <img src="images/heritage-architecture.jpg" alt="Algerian traditional architecture">
+            <div class="heritage-info">
+                <span>04 — Architecture</span>
+                <h3>Algerian Architecture</h3>
+                <p>
+                    Discover historic houses, decorated doors,
+                    arches and beautiful architectural details.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="travel-quiz" class="travel-quiz">
+    <div class="container">
+        <h2>Discover Your Algeria Destination</h2>
+        <p>Answer a few questions and find your next adventure!</p>
+
+        <div class="quiz-box">
+            <label for="travelChoice">What kind of place do you prefer?</label>
+
+            <select id="travelChoice">
+                <option value="">Choose your preference</option>
+                <option value="nature">Nature and mountains</option>
+                <option value="history">History and culture</option>
+                <option value="beach">Beaches and the sea</option>
+            </select>
+
+            <button id="discoverBtn" type="button">
+                Discover My Destination
+            </button>
+
+            <p id="quizResult" aria-live="polite"></p>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+
+        <p class="section-subtitle">GET IN TOUCH</p>
+
+        <h2>Let's Explore Together</h2>
+
+        <p>
+            Have questions about Algeria?
+            Send us a message.
+        </p>
+
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject"
+                   placeholder="Message subject" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="5"
+                      placeholder="Write your message..."
+                      required></textarea>
+        </div>
+
+        <button type="submit" class="hero-button">
+            SEND MESSAGE
+        </button>
+
+        <p id="formMessage" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+        
+
+    </main>
+	
+
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>ALGERIA <span>EXPLORER</span></h2>
+
+            <p>
+                Discover Algeria. Experience the Extraordinary.
+            </p>
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="footer-social">
+
+            <h3>Explore More</h3>
+
+            <p>Discover the beauty of Algeria with us.</p>
+
+            <a href="#home">Back to Top ↑</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Algeria Explorer. All Rights Reserved.</p>
+        <p>Made with passion for Algeria 🇩🇿</p>
+    </div>
+
+</footer>
+
+
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+   
+    <script src="script.js"></script>
+
+</body>
+</html>
+
