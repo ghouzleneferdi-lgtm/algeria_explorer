@@ -1,5 +1,26 @@
 
+function date() {
+
+    let today = new Date();
+
+    let days = [
+        "Sunday", "Monday", "Tuesday",
+        "Wednesday", "Thursday", "Friday", "Saturday"
+    ];
+
+    let day = days[today.getDay()];
+
+    let d = String(today.getDate()).padStart(2, "0");
+    let m = String(today.getMonth() + 1).padStart(2, "0");
+    let y = today.getFullYear();
+
+    document.getElementById("today").innerHTML =
+        "Today is: " + day + ":" + d + "/" + m + "/" + y;
+}
+date();
+
 document.addEventListener("DOMContentLoaded", () => {
+	     
 
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.querySelector(".nav-links");
